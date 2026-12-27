@@ -1,0 +1,6 @@
+{
+  "name": "Aditya Gill Fitness",
+  "description": "100% genuine fitness and protein supplements store based in Haryana & Delhi, India. Fast Pan-India delivery with GST bill and direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
